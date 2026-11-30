@@ -11,7 +11,7 @@ Free for Windows · macOS · Chromium mainline, with security patches and web st
 
 [简体中文](./README.md) | **English**
 
-![Turbo Browser main window](https://tbrowser.cn/static/img/guide/turbo-browser@2x.jpg?_=20260708)
+![Turbo Browser main window](https://tbrowser.cn/static/img/guide/turbo-browser@2x.jpg?_=20261130)
 
 _Turbo Browser main window_
 
@@ -29,16 +29,16 @@ _Turbo Browser main window_
 
 ## ✨ Why Turbo
 
-| Highlight | Description |
-| --- | --- |
-| 🚀 **Speed & performance** | Fast cold start, low memory use; relatively high [Speedometer](https://browserbench.org/Speedometer3.1/) scores (varies by hardware; for reference only) |
-| 🔧 **Engine updates** | Tracks the Chromium mainline; security patches and web standards stay current — see [Download](https://tbrowser.cn/en/guide/download.html) for the current version |
-| 🌐 **Familiar foundation** | Chromium core — web compatibility, extensions, and DevTools aligned with Chrome |
-| 🔄 **Accounts & sync** | Turbo or Google sign-in; Turbo incremental sync for bookmarks, passwords, settings, extensions (password sync off by default on new installs) |
-| 📦 **Easy migration** | Import bookmarks, passwords, autofill, and extensions from Chrome or Edge; Safari bookmarks on macOS |
-| ⚡ **Productivity** | Gestures / boss key, screenshots & split view, vertical / small-account tabs, bookmark menu & multi-column bookmarks, download extras (detects 11 download tools), tab & address-bar enhancements |
-| 🖥️ **Immersive mode** | Auto-hide tab strip and toolbar; can auto-enter next time; works with vertical tabs; `Ctrl/Cmd+F11`; keep window on top |
-| 🛍️ **Dual stores** | Chrome Web Store + Microsoft Edge Add-ons; Crx搜搜 one-click install from the extensions page |
+| Highlight                  | Description                                                                                                                                                                                       |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 🚀 **Speed & performance** | Fast cold start, low memory use; relatively high [Speedometer](https://browserbench.org/Speedometer3.1/) scores (varies by hardware; for reference only)                                          |
+| 🔧 **Engine updates**      | Tracks the Chromium mainline; security patches and web standards stay current — see [Download](https://tbrowser.cn/en/guide/download.html) for the current version                                |
+| 🌐 **Familiar foundation** | Chromium core — web compatibility, extensions, and DevTools aligned with Chrome                                                                                                                   |
+| 🔄 **Accounts & sync**     | Turbo or Google sign-in; Turbo incremental sync for bookmarks, passwords, settings, extensions (password sync off by default on new installs)                                                     |
+| 📦 **Easy migration**      | Import bookmarks, passwords, autofill, and extensions from Chrome or Edge; Safari bookmarks on macOS                                                                                              |
+| ⚡ **Productivity**        | Gestures / boss key, screenshots & split view, vertical / small-account tabs, bookmark menu & multi-column bookmarks, download extras (detects 11 download tools), tab & address-bar enhancements |
+| 🖥️ **Immersive mode**      | Auto-hide tab strip and toolbar; can auto-enter next time; works with vertical tabs; `Ctrl/Cmd+F11`; keep window on top                                                                           |
+| 🛍️ **Dual stores**         | Chrome Web Store + Microsoft Edge Add-ons; Crx搜搜 one-click install from the extensions page                                                                                                     |
 
 ---
 
@@ -75,16 +75,16 @@ _Turbo Browser main window_
 
 ### ✂️ UI & productivity
 
-| Capability | Description |
-| --- | --- |
-| **One-click skin / Split view** | Title-bar skin switch; side-by-side or top-and-bottom panes |
-| **Screenshots** | Full screen / page export (PNG / JPEG / PDF); Windows long screenshot; `Ctrl/Cmd+Shift+X` region capture |
-| **Download extras** | Parallel acceleration; detects 11 download tools; in-page confirm dialog; Alt quick-save images |
-| **Immersive mode** | Auto-hide tab strip and toolbar; can auto-enter next time; works with vertical tabs; `Ctrl/Cmd+F11` |
-| **New tab** | My shortcuts / Most visited; adjustable look and independent search engine |
-| **Bookmarks** | Bookmark menu, multi-column, auto-hide / icons only, open in a new tab, and more |
-| **Toolbar** | Customizable; restore pages, screenshot entry, and more |
-| **Other** | System theme, network proxy, custom cache location, clear selected data on exit |
+| Capability                      | Description                                                                                              |
+| ------------------------------- | -------------------------------------------------------------------------------------------------------- |
+| **One-click skin / Split view** | Title-bar skin switch; side-by-side or top-and-bottom panes                                              |
+| **Screenshots**                 | Full screen / page export (PNG / JPEG / PDF); Windows long screenshot; `Ctrl/Cmd+Shift+X` region capture |
+| **Download extras**             | Parallel acceleration; detects 11 download tools; in-page confirm dialog; Alt quick-save images          |
+| **Immersive mode**              | Auto-hide tab strip and toolbar; can auto-enter next time; works with vertical tabs; `Ctrl/Cmd+F11`      |
+| **New tab**                     | My shortcuts / Most visited; adjustable look and independent search engine                               |
+| **Bookmarks**                   | Bookmark menu, multi-column, auto-hide / icons only, open in a new tab, and more                         |
+| **Toolbar**                     | Customizable; restore pages, screenshot entry, and more                                                  |
+| **Other**                       | System theme, network proxy, custom cache location, clear selected data on exit                          |
 
 ### 🏷️ Tabs & address bar
 
